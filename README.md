@@ -82,11 +82,18 @@ All datasets are retrieved programmatically at a monthly frequency (`2015-01-01`
 
 2. **Run locally:**
    ```bash
-   git clone https://github.com/guvengokhan
+   git clone https://github.com/guvengokhan/macro-policy-fx-analysis.git
    cd macro-policy-fx-analysis
    pip install -r requirements.txt
    python macro_inflation_interest_analysis.py
    ```
+
+## Key Business Insights
+
+* **Monetary Policy Credibility & Disinflation Speed:** Synchronized and proactive monetary tightening in the **Euro Area** and **Poland** successfully re-anchored inflation expectations post-2022, demonstrating that positive real interest rate guidance accelerates disinflation without severe currency destabilization.
+* **Impact of Negative Real Rates on FX Volatility:** In **Türkiye**, prolonged periods of deeply negative ex-post real interest rates (`r = i - π`) triggered a self-reinforcing inflation-depreciation spiral in `EUR/TRY`, whereas the post-2023 return to orthodox monetary tightening measurably reduced exchange rate volatility and restored real yield attractiveness.
+* **Asymmetric Transmission Lags:** Cross-correlation analysis reveals that interest rate adjustments transmit to consumer prices with a noticeable time lag (typically **6 to 12+ months** in anchored regimes), highlighting why premature rate cuts before inflation expectations stabilize carry high reversal risks.
+* **Real Rate Differentials as a Currency Anchor:** Comparing `EUR/PLN` and `EUR/TRY` confirms that nominal interest rate hikes alone are insufficient to stabilize an emerging market currency unless the resulting **real interest rate spread** against the Euro Area turns sustainably positive.
 
 ---
 
