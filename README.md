@@ -82,7 +82,7 @@ All datasets are retrieved programmatically at a monthly frequency (`2015-01-01`
 
 2. **Run locally:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/guvengokhan
    cd macro-policy-fx-analysis
    pip install -r requirements.txt
    python macro_inflation_interest_analysis.py
